@@ -1,6 +1,3 @@
-# PhonePe_Insights
-PhonePe Data Analytics Dashboard built using Python, SQL and Streamlit to analyse transaction trends, user behaviour and insurance performance across India.
-
 # PhonePe Insights Dashboard
 
 This project is an interactive data analytics dashboard built using Python, SQL and Streamlit. It focuses on analysing digital payment trends, user engagement and insurance adoption across India using PhonePe data.
